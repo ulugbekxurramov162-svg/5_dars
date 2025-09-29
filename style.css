@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+
+    background-image: url('./img1.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 60px;
+    flex-direction: column;
+
+    animation-name: bg-change;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+
+.loading_container {
+    width: 70%;
+    height: 10px;
+    background-color: rgba(0, 0, 0, 0.51);
+    margin-bottom: 40px;
+    border-radius: 8px;
+
+}
+
+.loader {
+    border-radius: 5px;
+    width: 0%;
+    height: 100%;
+    background-color: yellow;
+
+    animation-name: loading;
+    animation-duration: 20s;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+}
+
+@keyframes loading {
+    0% {
+        width: 0%;
+    }
+
+    20% {
+        width: 50%;
+    }
+
+    80% {
+        width: 50%;
+    }
+
+    100% {
+        width: 100%;
+    }
+}
+
+@keyframes bg-change {
+    0% {
+        background-image: url('./img1.png');
+    }
+
+    50% {
+        background-image: url('./img2.png');
+    }
+}
+
+
+.img_circle {
+    width: 100px;
+    width: 100px;
+    border-radius: 30px;
+    animation-name: img_circle;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes img_circle {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+
+}
